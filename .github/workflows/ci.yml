@@ -13,7 +13,7 @@ jobs:
         working-directory: frontend
 
     steps:
-      - name: Checkout code
+      - name: Checkout the code
         uses: actions/checkout@v7
 
       - name: SetUp Node.js
